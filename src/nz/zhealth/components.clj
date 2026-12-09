@@ -138,61 +138,92 @@
 
 (defn about []
   (let [newsletter?* (h/local-signal :newsletter false)]
-  [:section {:id "about"
-             :class "scroll-mt-16 px-4 py-12 bg-gray-50 dark:bg-zinc-900"}
-   [:div {:class "max-w-5xl mx-auto"}
+    [:section {:id "about"
+               :class "scroll-mt-16 px-4 py-12 bg-gray-50 dark:bg-zinc-900"}
+     [:div {:class "max-w-5xl mx-auto"}
 
-    [:h2 {:class "text-3xl md:text-4xl font-bold text-center mb-12 text-green-800 dark:text-green-300"}
-     "🌿 About Zuri"]
+      [:h2 {:class "text-3xl md:text-4xl font-bold text-center mb-12 text-green-800 dark:text-green-300"}
+       "🌿 About Zuri"]
 
-    [:div {:class "font-bold text-xl text-center text-gray-600 dark:text-gray-400"}
-     [:p "Offering high quality Yoga and Pilates classes in the heart of the Kāpiti Coast since 2012"]
-     [:p "– and now, online too!"]]
+      [:div {:class "font-bold text-xl text-gray-600 dark:text-gray-400"}
+       [:p "Zuri  – Founder of Z Health | Award-Winning Yoga & Pilates Teacher"]]
 
-    [:p {:class "mb-4 text-gray-600 dark:text-gray-400"}
-     "Zuri is an award-winning teacher with over thirty years of experience in the exercise industry. Zuri’s qualifications include Exercise to Music, Aerobics, Step, Swiss Ball, Yoga, Zumba, Pilates, Yin Yoga, as well as Personal Training and Fitness Assessment. She is also a member of the NZ Register of Exercise Professionals and brings a wealth of knowledge to every practise."]
-    ;; Intro block
+      [:p {:class "mb-4 text-gray-600 dark:text-gray-400"}
+       "With over 35 years of experience in the fitness and wellness industry, Zuri brings a wealth of knowledge, passion and genuine care to everything she teaches. An award-winning teacher, she has dedicated her career to helping people move better, feel stronger and discover the benefits of a balanced, healthy lifestyle."]
+      [:p "Her extensive qualifications span Yoga, Pilates, Yin Yoga, Aerobics, Exercise to Music, Step, Swiss Ball, Zumba, Personal Training and Fitness Assessment."]
 
-    [:div {:class "flex flex-col md:flex-row gap-6 mb-12 text-gray-600 dark:text-gray-400"}
-     [:div {:class "md:w-1/3 flex justify-center"}
-      [:img {:src "img/namaste.webp"
-             :alt "Zuri Namaste"
-             :class "rounded-lg shadow-lg max-w-xs"}]]
-     [:div {:class "md:w-2/3"}
-      [:p {:class "mb-4"}
-       "With her background in modern contemporary dance paired with a passion for health and fitness, Zuri has the energy and passion to support you on your wellbeing journey. A mother of three, and now fit and fabulous in her fifties, Zuri has a breadth of understanding on how to balance work, rest and play."]
-      [:p {:class "italic text-gray-600 dark:text-gray-400"}
-       "“When I was young, I strived to push myself through dance and exercise, but after discovering Yoga in 1998 I began to slow down – finding a softness in my mind and body. While my body has not changed much in the last thirty years, I have learnt that the key to good health is how I feel. Through Pilates, I have found strength in stillness – learning that a deep connection to my body allows me to move with grace, flow and beauty. It is my passion to show everyone this same freedom of movement."]]]
+      ;; Journey through movement.
+      [:div {:class "font-bold text-xl text-gray-600 dark:text-gray-400"}
+       [:p "A Journey Through Movement"]]
 
-;; Award + mission block
-    [:div {:class "flex flex-col md:flex-row gap-6 text-gray-600 dark:text-gray-400"}
-     [:div {:class "md:w-1/3 flex justify-center"}
-      [:img {:src "img/yoga-teacher-of-year.webp"
-             :alt "Yoga teacher of the year award"
-             :class "rounded-lg shadow-lg max-w-xs"}]]
-     [:div {:class "md:w-2/3"}
-      [:p {:class "mb-4"}
-       "In 2012, Zuri founded Z Health with a simple dream: to offer mindful movement centred on breath, flow, and presence. Her classes gently guide you back to your own rhythm — helping you build strength, awareness, and ease in both body and mind."]
-      [:p {:class "mb-4"}
-       [:span {:class "font-semibold"} "In 2021, she was honoured as Yoga Teacher of the Year"] " — a reflection of her deeply personal and supportive approach. Her students describe her as intuitive, kind, and inspiring — someone who truly listens and meets people where they are."]
-      [:p
-       "Zuri is passionate about giving you the space to reconnect with your own internal power and physical strength as she guides you through this journey. Zuri believes that, like her, we can all live a life of balance, pleasure, and strength through learning how to prioritise our wellbeing and value the fluidity of movement."]]]
-     ;; --- Newsletter block at the end ---
-    [:section  {:class "flex justify-center mt-12 mb-24"}
+      [:p {:class "mb-4 text-gray-600 dark:text-gray-400"}
+       "Zuri's journey began with a background in contemporary dance and a lifelong passion for movement. After discovering Yoga in 1998, her perspective on health and fitness began to change. She learnt that true strength isn't always about pushing harder – sometimes it's about slowing down, listening to your body and finding strength in stillness."]
+      [:p "In 2012, Zuri founded " [:span {:class " font-semibold "} "Z Health"] " with a simple dream: to offer mindful movement centred on breath, flow and presence. Today, her teaching combines decades of experience with an intuitive, supportive approach that encourages everyone to move at their own pace, build confidence and reconnect with their body."]
+
+      [:div {:class "font-bold text-xl text-gray-600 dark:text-gray-400"}
+       [:p "My Philosophy"]]
+
+      [:div {:class "mb-4 flex flex-col md:flex-row gap-6 mb-12 text-gray-600 dark:text-gray-400"}
+       [:div {:class "md:w-1/3 flex justify-center"}
+        [:img {:src "img/zuri-yoga-flow.jpg"
+               :alt "Zuri Yoga Flow"
+               :class "max-w-xs aspect-[4/3] object-conver rounded-xl shadow-lg"}]]
+       [:div {:class "md:w-2/3"}
+        [:p {:class "mb-4 italic text-gray-600 dark:text-gray-400"}
+         "When I was younger, I pushed myself through dance and exercise, always striving to achieve more. But after discovering Yoga, I began to slow down and find a softness in both my mind and body."]
+        [:p {:class "italic text-gray-600 dark:text-gray-400"}
+         "Over the years, I've learnt that good health isn't simply measured by how we look or what our bodies can do – it's about how we feel. Through Yoga and Pilates, I've discovered that a deep connection with our body allows us to move with greater freedom, strength, grace and confidence."]
+        [:p {:class "italic text-gray-600 dark:text-gray-400"}
+         "My passion is to share this freedom of movement with others, helping people discover that it's never too late to feel stronger, more energised and more connected to themselves."]]]
+
+      [:div {:class "font-bold text-xl text-gray-600 dark:text-gray-400"}
+       [:p "Movement, Creativity & Living Well"]]
+
+      [:p {:class "mb-4 text-gray-600 dark:text-gray-400"}
+       "A proud mother of three and now a grandmother, Zuri believes life should be about more than exercise – it's about finding balance, embracing creativity and making time for the things that bring us joy."]
+      [:p {:class "text-gray-600 dark:text-gray-400"}
+       "Whether through Yoga, Pilates, Yin Yoga or her creative pursuits in art, Zuri continues to explore the connection between movement, expression and wellbeing."]
+      [:p {:class "text-gray-600 dark:text-gray-400"}
+       "Her philosophy is simple: " [:span {:class " font-bold "} " In stillness, we find strength!"]]
+      [:p {:class "text-gray-600 dark:text-gray-400"}
+       "Zuri invites you to join her on a journey of movement, discovery and wellbeing – finding your own rhythm, your own strength and your own flow."]
+
+      [:div {:class "font-bold text-xl text-gray-600 dark:text-gray-400"}
+       [:p "Recognition & Achievements"]]
+
+      [:div {:class "mb-4 flex flex-col md:flex-row gap-6 text-gray-600 dark:text-gray-400"}
+       [:div {:class "md:w-1/3 flex justify-center"}
+        [:img {:src "img/zuri-2021.jpg"
+               :alt "2021 Yoga teacher of the year award"
+               :class "max-w-xs object-cover rounded-xl shadow-lg"}]]
+       [:div {:class "md:w-2/3"}
+        [:p {:class "mb-4"}
+         "In 2021, she was honoured with the " [:span {:class "font-semibold"} "NZ Yoga Teacher of the Year "] "by Exercise Association NZ, recognising her contribution to the yoga industry and her commitment to her students."]]]
+
+      [:div {:class "mb-4 flex flex-col md:flex-row gap-6 text-gray-600 dark:text-gray-400"}
+       [:div {:class "md:w-1/3 flex justify-center"}
+        [:img {:src "img/Manukura-Award.png"
+               :alt "2026 Te Mahi Ako Manukura Award"
+               :class "max-w-xs object-cover rounded-xl shadow-lg"}]]
+       [:div {:class "md:w-2/3"}
+        [:p {:class "mb-4"}
+         "In 2026, she received the prestigious " [:span {:class "font-semibold"} " Te Mahi Ako Exercise – Manukura Award,"] " recognising her leadership, professionalism, dedication to ongoing learning and genuine commitment to supporting and inspiring others within the exercise industry."]]]
+;; --- Newsletter block at the end ---
+      [:section  {:class "flex justify-center mt-12 mb-24"}
 
      ;; Teaser button swaps itself for the signup form (client-side signal)
-     [:div {:id "newsletter-teaser"
-            :data-show (str "!" @newsletter?*)}
-      [:button {:type "button"
-                :class "inline-block self-center md:self-end px-6 py-3 text-xl rounded-2xl md:mt-0 md:mb-0 mb-8 font-semibold shadow-md bg-emerald-600 hover:bg-emerald-700 active:bg-emerald-800 transition-colors duration-300 text-white"
-                :aria-label "Show Mailchimp signup form"
-                :data-on:click (str @newsletter?* " = true")}
-       "Click here to join our Community Newsletter!"]]
-     [:div {:id "newsletter-signup"
-            :class "w-full"
-            :style "display:none"
-            :data-show @newsletter?*}
-      chimp/mailchimp-form]]]]))
+       [:div {:id "newsletter-teaser"
+              :data-show (str "!" @newsletter?*)}
+        [:button {:type "button"
+                  :class "inline-block self-center md:self-end px-6 py-3 text-xl rounded-2xl md:mt-0 md:mb-0 mb-8 font-semibold shadow-md bg-emerald-600 hover:bg-emerald-700 active:bg-emerald-800 transition-colors duration-300 text-white"
+                  :aria-label "Show Mailchimp signup form"
+                  :data-on:click (str @newsletter?* " = true")}
+         "Click here to join our Community Newsletter!"]]
+       [:div {:id "newsletter-signup"
+              :class "w-full"
+              :style "display:none"
+              :data-show @newsletter?*}
+        chimp/mailchimp-form]]]]))
 
 (def hero-section
   [:section
@@ -268,7 +299,7 @@
     [:img {:src img-src
            :alt title
            :loading "lazy"
-           :class "w-full max-w-xs rounded-xl shadow-lg"}]]
+           :class "w-full max-w-xs aspect-[4/3] object-contain rounded-xl shadow-lg"}]]
 
    [:div {:class "w-full md:w-2/3 text-center md:text-left"}
     [:h3 {:class "text-2xl font-semibold text-green-800 dark:text-green-300 mb-3"}
@@ -317,19 +348,19 @@
      "Yin Yoga"
      "Yin Yoga is “the other half” of yoga. A slow-paced practice with long-held asanas to stimulate the fascia and release deep-seated tension, de-stressing the mind and re-energizing the soul. Suitable for all levels."
      []
-     "img/childs-pose.webp")
+     "img/zuri-yin-yoga.jpg")
 
     (class-block
      "Yoga Flow"
      "A dynamic yoga practice aiming to rejuvenate the body and free the mind from tension and fatigue. Serves as an introduction to traditional forms of Yoga through physical postures."
      []
-     "img/warrior.webp")
+     "img/zuri-yoga-flow.jpg")
 
     (class-block
      "Pilates"
      "The Classical Pilates mat practice is a unique sequence of exercises designed by Joseph Pilates, incorporating dynamic moves to tone and strengthen the whole body while improving postural alignment and flexibility."
      []
-     "img/pilates.webp")
+     "img/zuri-magic-circle.jpg")
 
     (class-block
      "Yogilates"
@@ -338,7 +369,7 @@
       "Ideal for those new to Yoga and/or Pilates. Introduces basic Pilates principles and incorporates Yoga postures and breath to reconnect the mind, body, and soul."
       [:strong "One of my most popular classes!"]]
      []
-     "img/childs-pose-kapiti.webp")
+     "img/zuri-yogilates.jpg")
 
     (class-block
      "Online Yoga & Meditation"
@@ -359,21 +390,28 @@
     [:h2 {:class "text-3xl md:text-4xl font-bold text-center mb-12 text-green-800 dark:text-green-300"}
      "🌿 Why Z Health?"]
 
-    [:div  {:class "mb-4 text-l text-gray-600 dark:text-gray-400"}
-     [:p "✔ 35+ years teaching movement & exercise"]
-     [:p "✔ 14+ years of Z Health on the Kāpiti Coast"]
-     [:p "✔ NZ Exercise Association Yoga Teacher of the Year 2021"]
-     [:p "✔ Qualified Yoga & Pilates teacher"]
-     [:p "✔ Welcoming, supportive classes"]
-     [:p "✔ A strong focus on 50+ wellbeing"]
-     [:p "✔ Small, friendly local community"]
-     [:p "✔ In-person & online options"]
-     [:p "✔ Classes designed for real people and real bodies"]]
+    [:div {:class "mb-4 flex flex-col md:flex-row gap-6 text-gray-600 dark:text-gray-400"}
+     [:div {:class "md:w-2/3"}
+      [:div  {:class "mb-4 text-l text-gray-600 dark:text-gray-400"}
+       [:p "✔ 35+ years teaching movement & exercise"]
+       [:p "✔ 15+ years of Z Health on the Kāpiti Coast"]
+       [:p "✔ Te Mahi Ako Exercise – Manukura Award Winner 2026"]
+       [:p "✔ NZ Exercise Association Yoga Teacher of the Year 2021"]
+       [:p "✔ Qualified Yoga & Pilates teacher"]
+       [:p "✔ Welcoming, supportive classes"]
+       [:p "✔ A strong focus on 50+ wellbeing"]
+       [:p "✔ Small, friendly local community"]
+       [:p "✔ In-person & online options"]
+       [:p "✔ Classes designed for real people and real bodies"]]
 
-    [:div  {:class "mb-4 font-bold text-l text-gray-600 dark:text-gray-400"}
-     [:p "Experienced enough to know the body."]
-     [:p "Passionate enough to keep learning."]
-     [:p "Curious enough to keep creating."]]]])
+      [:div  {:class "mb-4 font-bold text-l text-gray-600 dark:text-gray-400"}
+       [:p "Experienced enough to know the body."]
+       [:p "Passionate enough to keep learning."]
+       [:p "Curious enough to keep creating."]]]
+     [:div {:class "md:w-1/3 flex justify-center"}
+      [:img {:src "img/zuri-red.jpg"
+             :alt "Zuri"
+             :class "max-w-xs rounded-xl shadow-lg"}]]]]])
 
 (def timetable-section
   [:section {:id "timetable"

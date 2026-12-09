@@ -1,5 +1,5 @@
 {:tasks
- {:init (do (def tailwind "bin/tailwindcss")
+ {:init (do (def tailwind "tailwindcss")
             (def css-in "resources/tailwind.css")
             (def css-out "target/resources/public/css/main.css")
             (def image-ref "ghcr.io/frap/zhealth:latest"))
@@ -19,11 +19,20 @@
              :task    (clojure "-T:build uber")}
 
   serve     {:doc  "Run the uberjar locally (PORT defaults to 3000)"
+             :depends [uber]
              :task (shell "java -jar target/zhealth.jar")}
 
   image     {:doc  "Build the linux/amd64 server image with podman"
              :task (shell "podman build --platform linux/amd64 -t" image-ref ".")}
 
-  push      {:doc     "Build and push the image to GHCR (podman login ghcr.io first)"
-             :depends [image]
-             :task    (shell "podman push" image-ref)}}}
+  image-local {:doc  "Build a native (arm64) image for local testing"
+             :task (shell "podman build -t zhealth:local .")}
+
+  run-local   {:doc     "Run the local image on PORT 3000"
+             :depends [image-local]
+             :task    (shell "podman run --rm -p 3000:3000 zhealth:local")}
+
+  ;; push      {:doc     "Build and push the image to GHCR (podman login ghcr.io first)"
+  ;;            :depends [image]
+  ;;            :task    (shell "podman push" image-ref)}
+  }}
