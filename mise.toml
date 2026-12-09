@@ -1,0 +1,5 @@
+[tools]
+"aqua:tailwindlabs/tailwindcss" = "latest"
+babashka = "latest"
+"github:clojure-lsp/clojure-lsp" = "latest"
+"github:weavejester/cljfmt" = "latest"

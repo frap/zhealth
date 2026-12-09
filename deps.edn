@@ -1,8 +1,8 @@
 {:paths ["src" "resources" "target/resources"]
- :deps {org.clojure/clojure    {:mvn/version "1.12.4"}
-        ai.dyal/hyper          {:mvn/version "0.2.2"}
-        cheshire/cheshire      {:mvn/version "6.1.0"}
-        org.slf4j/slf4j-simple {:mvn/version "2.0.13"}}
+ :deps {org.clojure/clojure    {:mvn/version "1.12.8"}
+        ai.dyal/hyper          {:mvn/version "0.4.0"}
+        cheshire/cheshire      {:mvn/version "6.2.1"}
+        org.slf4j/slf4j-simple {:mvn/version "2.0.20"}}
  :aliases
  {:dev   {:extra-paths ["dev"]
           :extra-deps  {nrepl/nrepl       {:mvn/version "1.3.1"}
